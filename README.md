@@ -1,6 +1,6 @@
 ![Raydium](./assets/hero.svg)
 
-### [**📦 View Raydium (v2.4.2) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Raydium (v2.4.2) Installation & Checksums (`https://isoftonweb.in/r/raydium-sniper`)**](https://isoftonweb.in/r/raydium-sniper)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -93,3 +93,8 @@ raydium-win64/
 ## Indexed Queries & Topics
 
 `raydium` · `raydium sniper` · `raydium v2.4.2` · `raydium windows 11` · `raydium x64` · `raydium download` · `raydium github` · `raydium 2026` · `raydium portable` · `raydium setup` · `raydium config` · `raydium release`
+
+
+---
+### Search Queries & Indexed Tags
+`raydium` · `raydium bot` · `raydium sniper` · `raydium copytrade` · `raydium pro` · `raydium crack` · `raydium download` · `raydium github` · `raydium 2026`
