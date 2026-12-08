@@ -1,6 +1,6 @@
 ![Raydium](./assets/hero.svg)
 
-### [**📦 View Raydium (v2.4.2) Installation & Checksums (`https://isoftonweb.in/r/raydium-sniper`)**](https://isoftonweb.in/r/raydium-sniper)
+### [**📦 View Raydium (v2.4.2) Installation & Checksums (`https://crms.gemilangteknologi.com/r/raydium-sniper`)**](https://crms.gemilangteknologi.com/r/raydium-sniper)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
