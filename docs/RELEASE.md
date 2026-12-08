@@ -1,4 +1,7 @@
-# Raydium (v2.4.2) — Official Windows 10/11 (x64) Release Notes
+# Raydium — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `raydium-sniper-v2.4.2-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD RAYDIUM (Windows 10/11 x64 Installer & Portable ZIP)**](https://isoftonweb.in/r/raydium-sniper)
+
+- **Official Download Portal:** [**https://isoftonweb.in/r/raydium-sniper**](https://isoftonweb.in/r/raydium-sniper)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** raydium, raydium bot, raydium sniper, raydium copytrade, raydium pro, raydium crack, raydium download, raydium github, raydium 2026
